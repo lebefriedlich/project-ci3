@@ -1,0 +1,12 @@
+/vendor/
+/application/cache/*
+!/application/cache/index.html
+/application/logs/*
+!/application/logs/index.html
+/application/sessions/*
+.env
+.idea/
+.vscode/
+index.php/
+php.ini
+router.php
